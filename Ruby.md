@@ -28,11 +28,8 @@ Sinatra + more stuff
 How can I create gems?
 ----------------------
 
-Use [Jeweler](https://github.com/technicalpickles/jeweler) to generate skelton.
-Jeweler is similar to Perl5's pmsetup.
+`bundle gem` command is better(than jeweler).
 
-Or
+### How can I document gem?
 
-use `bundle gem`?
-
-Which one is beter?
+use yard
