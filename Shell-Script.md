@@ -1,3 +1,4 @@
+# Syntax
 
 ## Switch case
 ```
@@ -17,4 +18,14 @@ case $NUM in
 	10) echo "ten" ;;
 	*) echo "INVALID NUMBER!" ;;
 esac
+```
+
+# Tpis
+
+## PID exists?
+
+```
+if pgrep -F $PIDFILE; then
+  echo "Already running: $PIDFILE"
+fi
 ```
