@@ -20,7 +20,24 @@ case $NUM in
 esac
 ```
 
-# Tpis
+# Tips
+
+## getopt
+
+```
+while getopts ":hd:" opt; do
+  case $opt in
+    d ) echo "directory = $OPTARG"; mydir="$OPTARG"; shift $((OPTIND-1)); OPTIND=1 ;;
+    h ) helptext
+      graceful_exit ;;
+    * ) usage
+      clean_up
+      exit 1
+  esac
+done
+
+shift "$((OPTIND - 1))"
+```
 
 ## PID exists?
 
