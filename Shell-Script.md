@@ -29,3 +29,6 @@ if pgrep -F $PIDFILE; then
   echo "Already running: $PIDFILE"
 fi
 ```
+
+## Install procps
+pgrep, pkill, and some utilities are included in `procps` package.
