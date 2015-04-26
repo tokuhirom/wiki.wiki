@@ -50,6 +50,83 @@ fi
 ## Install procps
 pgrep, pkill, and some utilities are included in `procps` package.
 
+## start/stop daemons
+
+```
+#!/bin/bash
+
+#######################################
+# Run the daemon process
+#
+# Arguments:
+#   pidfile   PID file
+#   logfile   stdout/stderr log file
+#   $*        command line for the child process
+# Returns:
+#   None
+#######################################
+function start_daemon() {
+    local _pidfile=$1
+    local _logfile=$2
+    shift 2
+
+    if running $_pidfile; then
+        echo "Already running"
+        exit 1
+    fi
+
+    nohup -- $* >> $_logfile 2>&1 &
+    local _cpid=$!
+    echo $_cpid > $_pidfile
+    disown $_cpid
+}
+
+#######################################
+# Check the process status
+#
+# Arguments:
+#   pidfile   PID file
+# Returns:
+#   1 if the process is not running
+#   0 if the process is running
+#######################################
+function running {
+    local _pidfile=$1
+
+    if [[ -f $_pidfile ]]; then
+        local _pid=$(cat $_pidfile)
+        if ps -p $_pid > /dev/null; then
+            return 0
+        fi
+    fi
+    return 1
+}
+
+#######################################
+# Kill the process
+#
+# Arguments:
+#   pidfile   PID file
+# Returns:
+#   None
+#######################################
+function stop_daemon() {
+    local _pidfile=$1
+
+    if [[ -f $_pidfile ]]; then
+        local _pid=$(cat $_pidfile)
+        if kill -TERM $_pid; then
+            echo "Killed previous process: $_pid"
+        else
+            echo "No previous process"
+        fi
+        rm $_pidfile
+    else
+        echo "There is no pid file: $_pidfile"
+    fi
+}
+```
+
 # Ref.
 
 ## Google Shell Script Style Guide
