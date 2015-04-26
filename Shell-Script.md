@@ -49,3 +49,8 @@ fi
 
 ## Install procps
 pgrep, pkill, and some utilities are included in `procps` package.
+
+# Ref.
+
+## Google Shell Script Style Guide
+https://google-styleguide.googlecode.com/svn/trunk/shell.xml
