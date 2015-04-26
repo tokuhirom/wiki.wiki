@@ -127,6 +127,16 @@ function stop_daemon() {
 }
 ```
 
+## nohup
+Shell sends SIGHUP each child process when exiting shell.
+Normally, child processes exits when receiving SIGHUP.
+
+nohup solves this issue.
+nohup masks SIGHUP.
+
+Another option, there is a `disown` built-in function in bash.
+`disown` removes child process from job table. Then, shell don't send SIGHUP to the processes.
+
 # Ref.
 
 ## Google Shell Script Style Guide
