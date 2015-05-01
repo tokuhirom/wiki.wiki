@@ -1,3 +1,14 @@
+# Options
+
+## `shopt -s -o nounset`
+abort on unknown variable. It likes `use strict`.
+
+## `set -e`
+autodie.
+
+## `set -x`
+show every commands. It's useful on debugging.
+
 # Syntax
 
 ## Switch case
