@@ -33,6 +33,14 @@ esac
 
 # Tips
 
+## User exists
+```
+if id -u www-data >/dev/null 2>&1; then
+else
+    useradd -s /usr/sbin/nologin -r -M www-data
+fi
+```
+
 ## getopt
 
 ```
