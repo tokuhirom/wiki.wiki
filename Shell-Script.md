@@ -36,6 +36,7 @@ esac
 ## User exists
 ```
 if id -u www-data >/dev/null 2>&1; then
+    echo "There is www-data user"
 else
     useradd -s /usr/sbin/nologin -r -M www-data
 fi
