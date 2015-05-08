@@ -61,7 +61,17 @@ fi
 ## Install procps
 pgrep, pkill, and some utilities are included in `procps` package.
 
+## User checking
+
+```
+if [[ $EUID -ne 0 ]]; then
+   echo "This script must be run as root" 
+   exit 1
+fi
+```
+
 ## start/stop daemons
+I recommend to use systemd, if it's available.
 
 ```
 #!/bin/bash
