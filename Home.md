@@ -7,4 +7,5 @@ This is tokuhirom's personal wiki space.
 # Ops
 
  * [[znc]]
- * [[Server Setup]]
+ * [[VPS Server Setup]]
+ * [[systemd]]
