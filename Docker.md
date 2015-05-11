@@ -20,6 +20,10 @@ docker run -d -p 6667 -v $HOME/.znc:/znc-data jimeh/znc
   -v, --volume=[]            Bind mount a volume
 ```
 
+## `-p`
+
+`-p 20030:20030` is okay.
+
 # Fig
 Fig is a tool for managing multiple contianers like Proclet
 It links multiple containers by name.
