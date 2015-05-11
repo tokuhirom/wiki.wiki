@@ -19,3 +19,6 @@ docker run -d -p 6667 -v $HOME/.znc:/znc-data jimeh/znc
   -p, --publish=[]           Publish a container's port(s) to the host
   -v, --volume=[]            Bind mount a volume
 ```
+
+# Fig
+Fig is a tool for managing multiple contianers like Proclet.
