@@ -21,4 +21,10 @@ docker run -d -p 6667 -v $HOME/.znc:/znc-data jimeh/znc
 ```
 
 # Fig
-Fig is a tool for managing multiple contianers like Proclet.
+Fig is a tool for managing multiple contianers like Proclet
+It links multiple containers by name.
+
+# Login to the images.
+```
+docker exec -it <container> /bin/bash
+```
