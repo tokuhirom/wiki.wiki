@@ -1,0 +1,21 @@
+# install
+
+```
+yum install -y docker
+systemctl start docker
+systemctl enable docker
+```
+
+```
+docker run -d -p 6667 -v $HOME/.znc:/znc-data jimeh/znc
+```
+
+# Popular options
+
+```
+docker run -d -p 6667 -v $HOME/.znc:/znc-data jimeh/znc
+
+  -d, --detach=false         Run container in background and print container ID
+  -p, --publish=[]           Publish a container's port(s) to the host
+  -v, --volume=[]            Bind mount a volume
+```
