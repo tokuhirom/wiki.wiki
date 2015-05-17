@@ -3,3 +3,4 @@ Java contains APIs for parsing/writing XML.
 
 There is some implementations:
 * http://woodstox.codehaus.org/
+* http://xerces.apache.org/
