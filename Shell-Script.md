@@ -167,6 +167,11 @@ nohup masks SIGHUP.
 Another option, there is a `disown` built-in function in bash.
 `disown` removes child process from job table. Then, shell don't send SIGHUP to the process.
 
+## Get pid from pipeline
+
+    ( tail -f $1 & echo $! >&3 ) 3>pid | nc -l -p 9977
+    kill $(<pid)
+
 # Ref.
 
 ## Google Shell Script Style Guide
