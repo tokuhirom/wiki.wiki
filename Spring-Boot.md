@@ -1,5 +1,9 @@
 Boot~
 
+# Interceptor
+
+* hook point like BEFORE_DISPATCH/AFTER_DISPATCH
+
 # logging
 
 org.springframework.boot.logging.LoggingSystem is an abstract classs for logger classes.
