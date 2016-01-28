@@ -5,3 +5,12 @@
    INSERT INTO user (name) VALUES (#{name});
   </insert>
 ```
+
+アノテーションの場合、`@Options` で指定可能。
+```
+public interface HelloMapper {
+  @Insert("insert into tbl_hello (message) values(#{message})")
+  @Options(useGeneratedKeys=true, keyProperty="id")
+  int insert(String message);
+}
+```
