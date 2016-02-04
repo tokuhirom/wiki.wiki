@@ -1,3 +1,6 @@
+# あるスタブがある引数で呼ばれていることを確認したい
+use verify()
+
 # Inject real objects into private @Autowired fields
 Use @Spy annotation.
 ```
